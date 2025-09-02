@@ -279,18 +279,4 @@ The MUX_S_PERMISSION_DENIED and MUX_S_FAILURE include a reason:
 #define MUX_FWD_REMOTE	2
 #define MUX_FWD_DYNAMIC	3
 
-XXX TODO
-XXX extended status (e.g. report open channels / forwards)
-XXX lock (maybe)
-XXX watch in/out traffic (pre/post crypto)
-XXX inject packet (what about replies)
-XXX server->client error/warning notifications
-XXX send signals via mux
-XXX ^Z support in passengers
-XXX extensions for multi-agent
-XXX extensions for multi-X11
-XXX session inspection via master
-XXX signals via mux request
-XXX list active connections via mux
-
 $OpenBSD: PROTOCOL.mux,v 1.14 2024/01/08 05:11:18 djm Exp $
