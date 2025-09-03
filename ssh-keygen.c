@@ -1784,10 +1784,10 @@ do_ca_sign(struct passwd *pw, const char *ca_key_path, int prefer_agent,
 	finalise_cert_exts();
 	for (i = 0; i < argc; i++) {
 		/* Split list of principals */
+		plist = NULL;
 		n = 0;
 		if (cert_principals != NULL) {
 			otmp = tmp = xstrdup(cert_principals);
-			plist = NULL;
 			for (; (cp = strsep(&tmp, ",")) != NULL; n++) {
 				plist = xreallocarray(plist, n + 1, sizeof(*plist));
 				if (*(plist[n] = xstrdup(cp)) == '\0')
